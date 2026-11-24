@@ -1,0 +1,56 @@
+pkgs/cronet_http/CHANGELOG.md
+  h_50233caeef8526 12-25
+pkgs/cronet_http/example/integration_test/client_test.dart
+  h_50233caeef8526 63-64,208-238
+pkgs/cronet_http/lib/src/cronet_client.dart
+  h_50233caeef8526 585-615,640,664,666-688,695,753-754,774,780-781,800-802,804-807,832,846,875,997-1007,1010-1025,1028-1029,1036,1090,1092-1102
+pkgs/cupertino_http/test/client_conformance_test.dart
+  h_50233caeef8526 52
+pkgs/http/test/html/client_conformance_test.dart
+  h_50233caeef8526 22
+pkgs/http/test/io/client_conformance_test.dart
+  h_50233caeef8526 21
+pkgs/http2/CHANGELOG.md
+  h_50233caeef8526 32-36
+pkgs/http2/lib/src/async_utils/async_utils.dart
+  h_50233caeef8526 6,165-191
+pkgs/http2/lib/src/connection.dart
+  h_50233caeef8526 9,88-104,173-177,447-448,464-475,533-541
+pkgs/http2/lib/src/flowcontrol/window_handler.dart
+  h_50233caeef8526 32-36
+pkgs/http2/lib/src/settings/settings.dart
+  h_50233caeef8526 90-93,159-164,231
+pkgs/http2/lib/src/streams/stream_handler.dart
+  h_50233caeef8526 9,166,671-682,796-798,802-809,965-971
+pkgs/http2/lib/src/sync_errors.dart
+  h_50233caeef8526 86-101
+pkgs/http2/test/server_test.dart
+  h_50233caeef8526 8,1039-1189
+pkgs/http_client_conformance_tests/lib/http_client_conformance_tests.dart
+  h_50233caeef8526 12,34,50,87-88
+pkgs/http_client_conformance_tests/lib/src/leak_server.dart
+  h_50233caeef8526 1-69
+pkgs/http_client_conformance_tests/lib/src/leak_server_vm.dart
+  h_50233caeef8526 1-14
+pkgs/http_client_conformance_tests/lib/src/leak_server_web.dart
+  h_50233caeef8526 1-14
+pkgs/http_client_conformance_tests/lib/src/leak_tests.dart
+  h_50233caeef8526 1-131
+pkgs/http_client_conformance_tests/lib/src/timeline_logging_vm.dart
+  h_50233caeef8526 1-17
+pkgs/http_client_conformance_tests/lib/src/timeline_logging_web.dart
+  h_50233caeef8526 1-6
+pkgs/ok_http/example/integration_test/client_test.dart
+  h_50233caeef8526 56-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "620091c7922498cf83809946a6ce47fae5a0d11b",
+  "prompts": {},
+  "humans": {
+    "h_50233caeef8526": {
+      "author": "Brahim Guaali <guaalibrahim@gmail.com>"
+    }
+  }
+}

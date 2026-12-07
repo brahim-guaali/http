@@ -1,0 +1,86 @@
+.github/workflows/cronet.yml
+  h_50233caeef8526 36,78
+.github/workflows/cupertino.yml
+  h_50233caeef8526 71
+.github/workflows/cupertino_ffigen.yml
+  h_50233caeef8526 51
+.github/workflows/dart.yml
+  h_50233caeef8526 33,60,119,151,228,369,409,449,489,529,569,609,649,689,729,769,809,849,889,929,969,1009
+.github/workflows/groundskeeper.yml
+  h_50233caeef8526 58
+.github/workflows/health.yaml
+  h_50233caeef8526 12
+.github/workflows/http2.yaml
+  h_50233caeef8526 39,64
+.github/workflows/http_multi_server.yaml
+  h_50233caeef8526 39,68
+.github/workflows/http_parser.yaml
+  h_50233caeef8526 40,65
+.github/workflows/okhttp.yaml
+  h_50233caeef8526 38
+.github/workflows/post_summaries.yaml
+  h_50233caeef8526 16
+.github/workflows/web_socket_channel.yaml
+  h_50233caeef8526 38,63,86
+pkgs/cronet_http/CHANGELOG.md
+  h_50233caeef8526 3-5
+pkgs/cronet_http/lib/src/cronet_client.dart
+  h_50233caeef8526 16-27
+pkgs/cronet_http/lib/src/jni/jni_bindings.dart
+  h_50233caeef8526 4468,9453-9499
+pkgs/cupertino_http/CHANGELOG.md
+  h_50233caeef8526 1,21-24,26-41
+pkgs/cupertino_http/lib/src/cupertino_client.dart
+  h_50233caeef8526 102-119,259-286,290-295,298-302,393-399,408,458-465,468-474,477-514,516,518-519,521,523-525,527-555,581,607,654-681
+pkgs/cupertino_http/pubspec.yaml
+  h_50233caeef8526 2,16-18
+pkgs/cupertino_http/test/client_metrics_test.dart
+  h_50233caeef8526 1-145
+pkgs/cupertino_http/test/main.dart
+  h_50233caeef8526 7,31
+pkgs/http/CHANGELOG.md
+  h_50233caeef8526 24-41
+pkgs/http/lib/src/browser_client.dart
+  h_50233caeef8526 141,146-147,187,196-197,216,218,225,230-231,234-238,241-242,245-257,259-267,269-297,299,301-308,310-311,313-325,328-334,336-339,341-344,346-355
+pkgs/http/lib/src/io_client.dart
+  h_50233caeef8526 148-149,151-155,158-165,174,186,195,212-215,227-239,248,268-293
+pkgs/http/test/html/client_conformance_test.dart
+  h_50233caeef8526 18-19,21
+pkgs/http/test/io/client_conformance_test.dart
+  h_50233caeef8526 17
+pkgs/http_client_conformance_tests/lib/http_client_conformance_tests.dart
+  h_50233caeef8526 69-82,114-116,135-140
+pkgs/http_client_conformance_tests/lib/src/leak_server.dart
+  h_50233caeef8526 10-11,17,54,58
+pkgs/http_client_conformance_tests/lib/src/leak_tests.dart
+  h_50233caeef8526 14,17,23-63,70-72,92-99,102-112,117-127,130-132,134-168
+pkgs/http_client_conformance_tests/lib/src/memory_vm.dart
+  h_50233caeef8526 1-8
+pkgs/http_client_conformance_tests/lib/src/memory_web.dart
+  h_50233caeef8526 1-8
+pkgs/http_client_conformance_tests/lib/src/redirect_server.dart
+  h_50233caeef8526 6,11-12,14-18,20-49,51-52,54,57-73,77-160,162-165,169-170,173-174
+pkgs/http_client_conformance_tests/lib/src/redirect_tests.dart
+  h_50233caeef8526 15-28,32-36,39-44,46,49-59,63,70,75,82,87,95,100,102-105,111-131,135-173,175,185,193,198,210,216-733
+pkgs/http_client_conformance_tests/lib/src/timeline_logging_vm.dart
+  h_50233caeef8526 7-12
+pkgs/http_client_conformance_tests/lib/src/timeline_logging_web.dart
+  h_50233caeef8526 5-8
+pkgs/http_client_conformance_tests/lib/src/utils.dart
+  h_50233caeef8526 1-40
+pkgs/ok_http/CHANGELOG.md
+  h_50233caeef8526 19-20
+pkgs/ok_http/lib/src/ok_http_web_socket.dart
+  h_50233caeef8526 131-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "499cff4f8c4f2336f66e64568bdb4b222655d4df",
+  "prompts": {},
+  "humans": {
+    "h_50233caeef8526": {
+      "author": "Brahim Guaali <guaalibrahim@gmail.com>"
+    }
+  }
+}

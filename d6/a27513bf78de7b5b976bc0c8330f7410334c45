@@ -1,0 +1,19 @@
+pkgs/cupertino_http/test/client_on_request_test.dart
+  s_3b83d92a7444c8::t_411ec2d2aa9172 81-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d6a27513bf78de7b5b976bc0c8330f7410334c45",
+  "prompts": {},
+  "sessions": {
+    "s_3b83d92a7444c8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_3b83d92a7444c8",
+        "model": "unknown"
+      },
+      "human_author": "Brahim Guaali <146823759+brahim-guaali@users.noreply.github.com>"
+    }
+  }
+}

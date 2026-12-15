@@ -1,0 +1,25 @@
+pkgs/cupertino_http/CHANGELOG.md
+  s_c28db6dce2125f::t_95a08b1f8766b2 1-7
+pkgs/cupertino_http/lib/src/cupertino_client.dart
+  s_c28db6dce2125f::t_18422ba7fa2dbb 109-111,121,123-124,292-310,320,327,454-455
+pkgs/cupertino_http/pubspec.yaml
+  s_c28db6dce2125f::t_8faaab1ae0c1b8 2
+pkgs/cupertino_http/test/client_on_request_test.dart
+  s_c28db6dce2125f::t_37053d18633e93 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0ae74e3ca2af3357d21bc41442e1e2ae159923a4",
+  "prompts": {},
+  "sessions": {
+    "s_c28db6dce2125f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c28db6dce2125f",
+        "model": "unknown"
+      },
+      "human_author": "Brahim Guaali <146823759+brahim-guaali@users.noreply.github.com>"
+    }
+  }
+}
